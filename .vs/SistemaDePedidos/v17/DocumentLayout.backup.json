@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|c:\\users\\rvane\\source\\repos\\practicas\\practica\\sistemadepedidos\\sistemadepedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|solutionrelative:sistemadepedidos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|c:\\users\\rvane\\source\\repos\\practicas\\practica\\sistemadepedidos\\sistemadepedidos\\restaurante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|solutionrelative:sistemadepedidos\\restaurante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|c:\\users\\rvane\\source\\repos\\practicas\\practica\\sistemadepedidos\\sistemadepedidos\\platillo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|solutionrelative:sistemadepedidos\\platillo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|c:\\users\\rvane\\source\\repos\\practicas\\practica\\sistemadepedidos\\sistemadepedidos\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD443618-8C72-4591-B079-54347CB214C4}|SistemaDePedidos\\SistemaDePedidos.csproj|solutionrelative:sistemadepedidos\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Restaurante.cs",
+              "DocumentMoniker": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Restaurante.cs",
+              "RelativeDocumentMoniker": "SistemaDePedidos\\Restaurante.cs",
+              "ToolTip": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Restaurante.cs",
+              "RelativeToolTip": "SistemaDePedidos\\Restaurante.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:30:20.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Platillo.cs",
+              "DocumentMoniker": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Platillo.cs",
+              "RelativeDocumentMoniker": "SistemaDePedidos\\Platillo.cs",
+              "ToolTip": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Platillo.cs",
+              "RelativeToolTip": "SistemaDePedidos\\Platillo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwBIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:24:17.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Pedido.cs",
+              "RelativeDocumentMoniker": "SistemaDePedidos\\Pedido.cs",
+              "ToolTip": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Pedido.cs",
+              "RelativeToolTip": "SistemaDePedidos\\Pedido.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:26:26.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaDePedidos\\Program.cs",
+              "ToolTip": "C:\\Users\\rvane\\source\\repos\\Practicas\\Practica\\SistemaDePedidos\\SistemaDePedidos\\Program.cs",
+              "RelativeToolTip": "SistemaDePedidos\\Program.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAgwEkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:20:47.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
